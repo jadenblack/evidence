@@ -133,7 +133,7 @@
 		"recast": "^0.23.4",
 		"svelte-sequential-preprocessor": "^2.0.1",
 		"sveltekit-autoimport": "^1.7.1",
-		"vite": "5.4.14",
+		"vite": "6.4.2",
 		"vitest": "^2.1.9",
 		"yaml": "^2.3.4",
 		"zod": "^3.23.7"
@@ -147,14 +147,14 @@
 		"@types/node": "^20.11.0",
 		"@typescript-eslint/typescript-estree": "^6.18.1",
 		"memfs": "^4.6.0",
-		"svelte": "^4.2.19",
+		"svelte": "^5.53.5",
 		"typescript": "^5.3.3"
 	},
 	"peerDependencies": {
 		"@evidence-dev/universal-sql": "workspace:*",
 		"nanoid": "3.3.8",
 		"perfect-debounce": "^1.0.0",
-		"svelte": "^4.2.19"
+		"svelte": "^5.53.5"
 	},
 	"peerDependenciesMeta": {
 		"svelte": {
